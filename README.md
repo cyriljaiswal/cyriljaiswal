@@ -19,7 +19,6 @@
 - 🎓 **Studying:** Software Engineering at MIT School of Computing
 - 💻 **Building:** **Personal Metrics API** (Python/Flask backend) & **ForgePC** (Interactive 3D PC builder)
 - 🧠 **Learning:** Cisco Networking, Data Structures, and Generative AI workflows
-- 🎯 **Hackathons:** Smart India Hackathon (Telemedicine Access for Rural Healthcare)
 
 ### 🛠️ Tech Stack
 <div align="center">
