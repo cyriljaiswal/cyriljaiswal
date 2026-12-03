@@ -17,7 +17,6 @@
 
 ### 🚀 What I'm Up To
 - 🎓 **Studying:** Software Engineering at MIT School of Computing
-- 💻 **Building:** **Personal Metrics API** (Python/Flask backend) & **ForgePC** (Interactive 3D PC builder)
 - 🧠 **Learning:** Cisco Networking, Data Structures, and Generative AI workflows
 
 ### 🛠️ Tech Stack
