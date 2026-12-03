@@ -7,7 +7,7 @@
   <a href="https://github.com/cyriljaiswal">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+@+MIT;Full-Stack+Developer+(React+%2B+Python);Exploring+Machine+Learning+%26+Networking;Gamer,+Guitarist+%26+Video+Editor" alt="Typing SVG" />
   </a>
-</p>
+</p>  
 
 <p align="center">
   I'm a second-year software engineering student based in Pune, building responsive web apps, backend APIs, and learning data structures. When I'm offline, I'm either hitting the gym, playing my acoustic guitar, or color grading videos in DaVinci Resolve.
