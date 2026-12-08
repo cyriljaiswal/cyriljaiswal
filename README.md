@@ -11,7 +11,7 @@
 
 <p align="center">
   I'm a second-year software engineering student based in Pune, building responsive web apps, backend APIs, and learning data structures. When I'm offline, I'm either hitting the gym, playing my acoustic guitar, or color grading videos in DaVinci Resolve.
-</p>
+</p>   
 
 ---
 
